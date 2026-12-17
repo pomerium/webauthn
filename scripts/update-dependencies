@@ -15,12 +15,11 @@ require-command() {
 update-tools() {
 	pushd "$_project_root"
 
-	require-command asdf
+	require-command mise
 
-	asdf install golang latest:1.27
-	asdf set golang latest:1.27
-	asdf install golangci-lint latest:2
-	asdf set golangci-lint latest:2
+	mise use --pin \
+		golang@1.27 \
+		golangci-lint@2
 
 	popd
 }
