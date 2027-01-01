@@ -3,7 +3,7 @@ module github.com/pomerium/webauthn
 go 1.25.0
 
 require (
-	github.com/ccoveille/go-safecast/v2 v2.1.0
+	github.com/ccoveille/go-safecast/v2 v2.1.2
 	github.com/fxamacker/cbor/v2 v2.10.0
 	github.com/go-jose/go-jose/v4 v4.1.9
 	github.com/google/go-tpm v0.9.8
